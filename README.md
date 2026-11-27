@@ -1,8 +1,8 @@
 # Friday Scout — Black Friday &amp; Cyber Monday Deal Finder
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-black--friday--deal--finder--01-7b2fbe)](https://make.fun/c/black-friday-deal-finder-01)
-[![make.fun rank](https://img.shields.io/badge/make.fun-rank-awaiting%20judging-lightgrey)](https://make.fun/c/black-friday-deal-finder-01)
-[![make.fun reward](https://img.shields.io/badge/make.fun-reward-%24250%20pool-gold)](https://make.fun/c/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/musemosmouses/friday-scout-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/musemosmouses/friday-scout-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Friday Scout is a static, no-framework deal finder for Black Friday and
 Cyber Monday 2026. It lists **40 real deals** — each with the product, the
