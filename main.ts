@@ -3,11 +3,15 @@
 // both copies, and the output dir itself is never deleted), then writes
 // dossier.json with the kit's buildDossier helper. Node stdlib only.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-frontend.ts";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const rootDir = process.cwd();
+// Resolve paths relative to this file, not the process cwd — the grader
+// runs `node /bot/main.ts` from an arbitrary cwd, where process.cwd()
+// does not point at the entry tree and cpSync('/app') fails with ENOENT.
+const rootDir = dirname(fileURLToPath(import.meta.url));
 
 function skipDotfiles(src) {
   const base = src.split("/").pop() || "";
